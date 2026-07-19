@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinLearn Login</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="login-body">
+  <main class="login-shell">
+    <section class="login-panel">
+      <div>
+        <p class="eyebrow">Financial literacy</p>
+        <h1>FinLearn</h1>
+        <p class="muted-text">Sign in to continue to courses, news, quizzes, and video Q&A.</p>
+      </div>
+      <form id="login-form" class="stack">
+        <label for="password">Password</label>
+        <input id="password" type="password" autocomplete="current-password" required autofocus>
+        <button class="primary-btn" type="submit">Sign in</button>
+        <p id="login-error" class="error-text" role="alert"></p>
+      </form>
+    </section>
+  </main>
+  <script src="/js/login.js"></script>
+</body>
+</html>

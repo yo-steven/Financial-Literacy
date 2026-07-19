@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinLearn</title>
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/index.html">FinLearn</a>
+    <nav class="tabs" aria-label="Main">
+      <button class="tab active" data-tab="courses">Courses</button>
+      <button class="tab" data-tab="news">News</button>
+    </nav>
+    <div class="topbar-actions">
+      <button id="logout-btn" class="icon-btn" title="Sign out" aria-label="Sign out">Log out</button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section id="courses-view" class="view-section">
+      <div class="section-head">
+        <div>
+          <h1>Courses</h1>
+        </div>
+      </div>
+      <div id="course-grid" class="course-grid"></div>
+      <section id="course-detail" class="course-detail hidden">
+        <button id="back-to-courses" class="text-btn" type="button">Back to courses</button>
+        <div id="course-detail-inner"></div>
+      </section>
+    </section>
+
+    <section id="news-view" class="view-section hidden">
+      <div class="section-head">
+        <div>
+          <h1>News</h1>
+        </div>
+        <button id="refresh-news-btn" class="secondary-btn" type="button">Refresh</button>
+      </div>
+      <div id="news-refresh-panel" class="refresh-panel hidden">
+        <div class="refresh-topline">
+          <span id="news-refresh-label">Refreshing news...</span>
+          <span id="news-refresh-counts">0 saved</span>
+        </div>
+        <div class="bar-track"><span id="news-refresh-bar"></span></div>
+        <div id="news-refresh-log" class="refresh-log"></div>
+      </div>
+      <div id="news-feed" class="news-feed"></div>
+      <button id="load-more-news" class="secondary-btn hidden" type="button">Load more</button>
+    </section>
+  </main>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

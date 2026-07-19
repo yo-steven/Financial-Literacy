@@ -1,0 +1,28 @@
+{
+  "name": "finlit-platform",
+  "version": "1.0.0",
+  "description": "Financial literacy platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "ingest:playlists": "node scripts/ingestPlaylists.js",
+    "quiz:generate": "node scripts/generateMissingQuizzes.js",
+    "check": "node --check server.js && node --check db/db.js && node --check db/schema.js && node --check db/sessionStore.js && node --check middleware/auth.js && node --check middleware/rateLimit.js && node --check routes/auth.js && node --check routes/courses.js && node --check routes/videos.js && node --check routes/qa.js && node --check routes/quiz.js && node --check routes/news.js && node --check services/deepseek.js && node --check services/newsScraper.js && node --check services/ragSearch.js && node --check services/steelScraper.js && node --check services/youtubeIngest.js && node --check scripts/ingestPlaylists.js && node --check scripts/generateMissingQuizzes.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "cheerio": "^1.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "node-cron": "^4.2.1",
+    "playwright-core": "^1.53.0",
+    "steel-sdk": "^0.11.0",
+    "youtube-transcript": "^1.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

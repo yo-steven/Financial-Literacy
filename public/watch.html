@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinLearn Watch</title>
+  <link rel="stylesheet" href="/css/app.css">
+  <script src="https://www.youtube.com/iframe_api"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/index.html">FinLearn</a>
+    <div id="video-title-nav" class="nav-title"></div>
+    <a class="text-btn" href="/index.html">Courses</a>
+  </header>
+
+  <main class="watch-shell">
+    <section class="watch-main">
+      <div class="player-frame">
+        <div id="yt-player"></div>
+      </div>
+      <div class="watch-title-row">
+        <h1 id="video-heading">Loading...</h1>
+        <button id="show-quiz-btn" class="secondary-btn hidden" type="button">Generate quiz</button>
+      </div>
+      <section class="qa-panel">
+        <div class="chat-profile">
+          <div class="chat-avatar" aria-hidden="true">F</div>
+          <div>
+            <h2>FinLearn Tutor</h2>
+            <p>Answers from this lesson transcript</p>
+          </div>
+        </div>
+        <div id="qa-messages" class="qa-messages"></div>
+        <div class="qa-compose">
+          <input id="qa-input" type="text" placeholder="Ask a question about the transcript">
+          <button id="qa-send" class="primary-btn" type="button">Send</button>
+        </div>
+      </section>
+    </section>
+
+    <aside class="transcript-aside">
+      <div class="panel-head">
+        <h2>Transcript</h2>
+        <span id="transcript-status" class="badge-gray"></span>
+      </div>
+      <div id="transcript-panel" class="transcript-panel"></div>
+      <p id="no-transcript" class="muted-text hidden">No transcript is available for this video.</p>
+    </aside>
+  </main>
+
+  <div id="quiz-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="quiz-title">
+    <section class="modal-panel">
+      <button id="quiz-x-btn" class="modal-close" type="button" aria-label="Close quiz">x</button>
+      <div id="quiz-intro">
+        <h2 id="quiz-title">Ready for a quick check?</h2>
+        <p id="quiz-intro-text" class="muted-text"></p>
+        <div class="button-row">
+          <button id="quiz-start-btn" class="primary-btn" type="button">Start quiz</button>
+          <button id="quiz-skip-btn" class="secondary-btn" type="button">Later</button>
+        </div>
+      </div>
+      <div id="quiz-body" class="hidden">
+        <div class="quiz-topline">
+          <span id="quiz-q-num"></span>
+          <div class="quiz-progress"><span id="quiz-progress-fill"></span></div>
+        </div>
+        <h3 id="quiz-question-text"></h3>
+        <div id="quiz-options" class="quiz-options"></div>
+        <p id="quiz-explanation" class="quiz-explanation hidden"></p>
+        <button id="quiz-next-btn" class="primary-btn hidden" type="button">Next</button>
+      </div>
+      <div id="quiz-results" class="hidden">
+        <h2>Quiz results</h2>
+        <p id="results-score-text" class="score-text"></p>
+        <p id="results-message" class="muted-text"></p>
+        <button id="quiz-close-btn" class="primary-btn" type="button">Done</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="/js/watch.js"></script>
+</body>
+</html>
